@@ -3,7 +3,7 @@ window.BRIEFING = {
   "date": "Friday, December 4, 2026",
   "asOf": "Live figures, latest available close",
   "updated": "Dec 4, 2026 · 7:00 AM ICT",
-  "topStory": "US equities rose sharply in the latest session, with the Nasdaq rose sharply. Crude rose sharply and gold rose sharply. See the sections below for the full board; your 7:00 AM briefing has the detailed analysis.",
+  "topStory": "US equities rose sharply in the latest session, with the Nasdaq rose sharply. Crude edged lower and gold edged higher. See the sections below for the full board; your 7:00 AM briefing has the detailed analysis.",
   "sections": [
     {
       "icon": "🇺🇸",
@@ -44,26 +44,26 @@ window.BRIEFING = {
       "rows": [
         {
           "name": "Nikkei 225 (Tokyo)",
-          "lvl": "61,609.90",
-          "chg": "+4.9%",
-          "dir": "up"
+          "lvl": "59,944.73",
+          "chg": "-0.2%",
+          "dir": "down"
         },
         {
           "name": "Hang Seng",
-          "lvl": "22,536.62",
-          "chg": "+1.4%",
-          "dir": "up"
+          "lvl": "22,272.52",
+          "chg": "-1.9%",
+          "dir": "down"
         },
         {
           "name": "Shanghai Composite",
-          "lvl": "3,664.02",
-          "chg": "+1.6%",
-          "dir": "up"
+          "lvl": "3,618.69",
+          "chg": "-1.5%",
+          "dir": "down"
         },
         {
           "name": "Kospi (Seoul)",
-          "lvl": "5,518.27",
-          "chg": "+17.1%",
+          "lvl": "5,241.55",
+          "chg": "+6.6%",
           "dir": "up"
         }
       ],
@@ -76,14 +76,14 @@ window.BRIEFING = {
       "rows": [
         {
           "name": "FTSE 100",
-          "lvl": "10,926.52",
-          "chg": "+3.0%",
+          "lvl": "10,996.37",
+          "chg": "+2.8%",
           "dir": "up"
         },
         {
           "name": "DAX",
-          "lvl": "25,812.68",
-          "chg": "+2.4%",
+          "lvl": "25,947.72",
+          "chg": "+2.0%",
           "dir": "up"
         }
       ],
@@ -109,26 +109,26 @@ window.BRIEFING = {
         },
         {
           "name": "USD/THB",
-          "lvl": "33.80",
-          "chg": "-0.6%",
-          "dir": "down"
+          "lvl": "34.02",
+          "chg": "+0.3%",
+          "dir": "up"
         },
         {
           "name": "USD/JPY",
-          "lvl": "160.91",
-          "chg": "+1.0%",
+          "lvl": "161.05",
+          "chg": "+0.9%",
           "dir": "up"
         },
         {
           "name": "EUR/USD",
-          "lvl": "1.0819",
-          "chg": "-1.4%",
+          "lvl": "1.0805",
+          "chg": "-1.2%",
           "dir": "down"
         },
         {
           "name": "Dollar Index (DXY)",
-          "lvl": "105.04",
-          "chg": "+0.6%",
+          "lvl": "105.19",
+          "chg": "+0.8%",
           "dir": "up"
         }
       ],
@@ -141,20 +141,20 @@ window.BRIEFING = {
       "rows": [
         {
           "name": "WTI Crude",
-          "lvl": "$84.36",
-          "chg": "+2.4%",
-          "dir": "up"
+          "lvl": "$82.22",
+          "chg": "-0.2%",
+          "dir": "down"
         },
         {
           "name": "Brent Crude",
-          "lvl": "$90.15",
-          "chg": "-5.8%",
+          "lvl": "$90.54",
+          "chg": "-5.4%",
           "dir": "down"
         },
         {
           "name": "Gold",
-          "lvl": "$3,758.80",
-          "chg": "+2.5%",
+          "lvl": "$3,679.30",
+          "chg": "+0.4%",
           "dir": "up"
         }
       ],
