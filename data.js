@@ -3,7 +3,7 @@ window.BRIEFING = {
   "date": "Wednesday, December 16, 2026",
   "asOf": "Live figures, latest available close",
   "updated": "Dec 16, 2026 · 7:00 AM ICT",
-  "topStory": "US equities fell sharply in the latest session, with the Nasdaq fell sharply. Crude fell sharply and gold edged lower. See the sections below for the full board; your 7:00 AM briefing has the detailed analysis.",
+  "topStory": "US equities fell sharply in the latest session, with the Nasdaq fell sharply. Crude edged lower and gold fell sharply. See the sections below for the full board; your 7:00 AM briefing has the detailed analysis.",
   "sections": [
     {
       "icon": "🇺🇸",
@@ -12,27 +12,27 @@ window.BRIEFING = {
       "rows": [
         {
           "name": "S&P 500",
-          "lvl": "6,937.13",
-          "chg": "-4.4%",
+          "lvl": "6,893.46",
+          "chg": "-5.0%",
           "dir": "down"
         },
         {
           "name": "Nasdaq Composite",
-          "lvl": "23,310.82",
-          "chg": "-3.0%",
+          "lvl": "23,106.43",
+          "chg": "-3.8%",
           "dir": "down"
         },
         {
           "name": "Dow Jones",
-          "lvl": "47,852.74",
-          "chg": "-5.7%",
+          "lvl": "47,713.51",
+          "chg": "-6.0%",
           "dir": "down"
         },
         {
           "name": "PHLX Semis (SOX)",
-          "lvl": "8,986.03",
-          "chg": "+0.6%",
-          "dir": "up"
+          "lvl": "8,840.19",
+          "chg": "-1.0%",
+          "dir": "down"
         }
       ],
       "note": "Index levels and daily change from the most recent session."
@@ -44,26 +44,26 @@ window.BRIEFING = {
       "rows": [
         {
           "name": "Nikkei 225 (Tokyo)",
-          "lvl": "58,198.21",
-          "chg": "-1.9%",
+          "lvl": "58,033.11",
+          "chg": "-3.0%",
           "dir": "down"
         },
         {
           "name": "Hang Seng",
-          "lvl": "22,126.36",
-          "chg": "-1.9%",
+          "lvl": "21,956.81",
+          "chg": "-2.2%",
           "dir": "down"
         },
         {
           "name": "Shanghai Composite",
-          "lvl": "3,627.56",
-          "chg": "-0.2%",
+          "lvl": "3,622.14",
+          "chg": "-0.8%",
           "dir": "down"
         },
         {
           "name": "Kospi (Seoul)",
-          "lvl": "5,010.04",
-          "chg": "-6.0%",
+          "lvl": "5,039.69",
+          "chg": "-4.2%",
           "dir": "down"
         }
       ],
@@ -76,14 +76,14 @@ window.BRIEFING = {
       "rows": [
         {
           "name": "FTSE 100",
-          "lvl": "10,604.86",
-          "chg": "-3.2%",
+          "lvl": "10,529.35",
+          "chg": "-4.1%",
           "dir": "down"
         },
         {
           "name": "DAX",
-          "lvl": "25,141.77",
-          "chg": "-2.4%",
+          "lvl": "24,931.99",
+          "chg": "-4.0%",
           "dir": "down"
         }
       ],
@@ -94,7 +94,7 @@ window.BRIEFING = {
       "title": "Tech / AI Theme",
       "span": false,
       "rows": [],
-      "note": "The Nasdaq fell sharply and the PHLX Semiconductor index edged higher — the clearest read on the day's AI/chip sentiment. Watch the US open for direction."
+      "note": "The Nasdaq fell sharply and the PHLX Semiconductor index fell sharply — the clearest read on the day's AI/chip sentiment. Watch the US open for direction."
     },
     {
       "icon": "💵",
@@ -109,26 +109,26 @@ window.BRIEFING = {
         },
         {
           "name": "USD/THB",
-          "lvl": "33.93",
-          "chg": "+0.3%",
+          "lvl": "33.99",
+          "chg": "+0.4%",
           "dir": "up"
         },
         {
           "name": "USD/JPY",
-          "lvl": "161.77",
+          "lvl": "162.12",
           "chg": "+0.6%",
           "dir": "up"
         },
         {
           "name": "EUR/USD",
-          "lvl": "1.0771",
-          "chg": "-0.9%",
+          "lvl": "1.0712",
+          "chg": "-1.7%",
           "dir": "down"
         },
         {
           "name": "Dollar Index (DXY)",
-          "lvl": "105.75",
-          "chg": "+0.1%",
+          "lvl": "106.27",
+          "chg": "+0.7%",
           "dir": "up"
         }
       ],
@@ -141,20 +141,20 @@ window.BRIEFING = {
       "rows": [
         {
           "name": "WTI Crude",
-          "lvl": "$75.97",
-          "chg": "-7.3%",
+          "lvl": "$76.82",
+          "chg": "-0.5%",
           "dir": "down"
         },
         {
           "name": "Brent Crude",
-          "lvl": "$81.74",
-          "chg": "-9.4%",
+          "lvl": "$82.64",
+          "chg": "-2.5%",
           "dir": "down"
         },
         {
           "name": "Gold",
-          "lvl": "$3,729.50",
-          "chg": "-0.4%",
+          "lvl": "$3,673.40",
+          "chg": "-1.9%",
           "dir": "down"
         }
       ],
